@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Zombie Lab Escape Room — Comic Survival</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">🧫<span class="logoMini" aria-hidden="true">🧟</span></div>
+      <div>
+        <h1 id="gameTitle">Zombie Lab Escape</h1>
+        <p class="sub">A comic-book survival run: one room, one lock, no mistakes left.</p>
+      </div>
+    </div>
+
+    <div class="status">
+      <div class="pill"><span class="label">Timer</span> <span id="timer">30:00</span></div>
+      <div class="pill"><span class="label">Agent</span> <span id="studentNameDisplay">—</span></div>
+      <div class="pill"><span class="label">Hints</span> <span id="hintsLeft">2</span></div>
+      <div class="pill"><span class="label">Score</span> <span id="score">0%</span></div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="card">
+        <h2>Mission</h2>
+        <p id="missionText">Loading…</p>
+      </div>
+
+      <div class="card">
+        <h2>Rooms</h2>
+        <ol id="roomList" class="roomlist"></ol>
+      </div>
+
+      <div class="card small">
+        <h2>Rules</h2>
+        <ul>
+          <li>Finish in <strong>30 minutes</strong>.</li>
+          <li>You can use <strong>5 hints max</strong>.</li>
+          <li>You must earn <strong>80%</strong> or higher to escape.</li>
+        </ul>
+      </div>
+    </aside>
+
+    <section class="panel">
+      <div id="screenIntro" class="screen">
+        <div class="hero">
+          <div class="heroArt"><img src="assets/lab_station.svg" alt="Lab station console illustration" /></div>
+          <h2>🚨 ALERT: Lab Station Z-12 is breached</h2>
+          <p>
+            A zombie virus is spreading through the station. Your job is to unlock the containment protocol by
+            solving cell biology puzzles. Each room has ONE lock. Crack it to reach the next sector.
+          </p>
+
+          
+          <div class="row" style="justify-content:center; gap:10px; margin-top:10px;">
+            <input id="studentNameInput" class="input" type="text" placeholder="Enter your name…" aria-label="Student name"
+                   style="min-width:260px; padding:10px 12px; border-radius:14px; border:1px solid rgba(255,255,255,.18); background:rgba(0,0,0,.28); color:#fff; font-weight:800;" />
+          </div>
+    
+          <div class="row">
+            <button id="startBtn" class="btn primary">Start Escape Room</button>
+            <button id="howBtn" class="btn">How to Play</button>
+          </div>
+
+          <div id="howBox" class="how hidden" role="region" aria-label="How to play">
+            <p><strong>How it works:</strong></p>
+            <ol>
+              <li>Complete puzzles in each room (you can revisit rooms).</li>
+              <li>Use at most 5 hints total.</li>
+              <li>Your score is based on first-try correctness (no penalty for learning, but score tracks best attempt).</li>
+              <li>When you’re ready, submit the final console to escape.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <div id="screenGame" class="screen hidden">
+        <div class="roomArtStrip"><img id="roomArtStrip" src="assets/issue_1.png" alt="Comic room cover" /></div>
+        <div class="roomHeader">
+          <div class="roomArtBox"><img id="roomArt" src="assets/issue_1.png" alt="Comic room cover" /></div>
+          <div>
+            <h2 id="roomTitle">Room</h2>
+            <p id="roomGoal" class="muted">Goal</p>
+          </div>
+          <div class="roomActions">
+            <button id="hintBtn" class="btn">Use Hint</button>
+            <button id="resetBtn" class="btn danger">Reset Progress</button>
+          </div>
+        </div>
+
+        <div id="puzzleArea" class="puzzles"></div>
+
+        <div class="footerRow">
+          <button id="prevRoomBtn" class="btn">← Previous</button>
+          <button id="nextRoomBtn" class="btn primary">Next →</button>
+          <button id="finalSubmitBtn" class="btn success">Final Console: Escape</button>
+        </div>
+
+        <div id="resultBox" class="result hidden" role="region" aria-label="Results"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bottombar">
+    <div class="hazard" aria-hidden="true"></div>
+    <span class="muted">Teacher tip: edit <code>questions.json</code> to change puzzles. Works offline.</span>
+  </footer>
+
+  <script src="game.js"></script>
+</body>
+</html>

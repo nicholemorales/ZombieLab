@@ -1,0 +1,524 @@
+{
+  "config": {
+    "title": "Zombie Lab Escape: Comic Survival Edition",
+    "time_limit_minutes": 30,
+    "max_hints": 5,
+    "pass_threshold": 0.8,
+    "rooms": [
+      {
+        "id": 1,
+        "name": "Issue #1: Sector 1",
+        "goal": "Solve the console lock to push back the infected."
+      },
+      {
+        "id": 2,
+        "name": "Issue #2: Sector 2",
+        "goal": "Solve the console lock to push back the infected."
+      },
+      {
+        "id": 3,
+        "name": "Issue #3: Sector 3",
+        "goal": "Solve the console lock to push back the infected."
+      },
+      {
+        "id": 4,
+        "name": "Issue #4: Sector 4",
+        "goal": "Solve the console lock to push back the infected."
+      },
+      {
+        "id": 5,
+        "name": "Issue #5: Sector 5",
+        "goal": "Solve the console lock to push back the infected."
+      },
+      {
+        "id": 6,
+        "name": "Issue #6: Sector 6",
+        "goal": "Solve the console lock to push back the infected."
+      },
+      {
+        "id": 7,
+        "name": "Issue #7: Sector 7",
+        "goal": "Solve the console lock to push back the infected."
+      },
+      {
+        "id": 8,
+        "name": "Issue #8: Sector 8",
+        "goal": "Solve the console lock to push back the infected."
+      },
+      {
+        "id": 9,
+        "name": "Issue #9: Sector 9",
+        "goal": "Solve the console lock to push back the infected."
+      },
+      {
+        "id": 10,
+        "name": "Issue #10: Sector 10",
+        "goal": "Solve the console lock to push back the infected."
+      },
+      {
+        "id": 11,
+        "name": "Issue #11: Sector 11",
+        "goal": "Solve the console lock to push back the infected."
+      },
+      {
+        "id": 12,
+        "name": "Issue #12: Sector 12",
+        "goal": "Solve the console lock to push back the infected."
+      },
+      {
+        "id": 13,
+        "name": "Issue #13: Sector 13",
+        "goal": "Solve the console lock to push back the infected."
+      },
+      {
+        "id": 14,
+        "name": "Issue #14: Sector 14",
+        "goal": "Solve the console lock to push back the infected."
+      },
+      {
+        "id": 15,
+        "name": "Issue #15: Sector 15",
+        "goal": "Solve the console lock to push back the infected."
+      },
+      {
+        "id": 16,
+        "name": "Issue #16: Sector 16",
+        "goal": "Solve the console lock to push back the infected."
+      },
+      {
+        "id": 17,
+        "name": "Issue #17: Sector 17",
+        "goal": "Solve the console lock to push back the infected."
+      },
+      {
+        "id": 18,
+        "name": "Issue #18: Sector 18",
+        "goal": "Solve the console lock to push back the infected."
+      },
+      {
+        "id": 19,
+        "name": "FINAL BOSS: Cure Vault",
+        "goal": "Defeat the last mutation.",
+        "hidden": true
+      }
+    ],
+    "schemes": [
+      {
+        "name": "blood_moon",
+        "label": "Blood Moon",
+        "accent": "#ff6278",
+        "bg": "assets/halftone_red.svg"
+      },
+      {
+        "name": "toxic_green",
+        "label": "Toxic Green",
+        "accent": "#6bffaa",
+        "bg": "assets/halftone_green.svg"
+      },
+      {
+        "name": "neon_ice",
+        "label": "Neon Ice",
+        "accent": "#78a4ff",
+        "bg": "assets/halftone_blue.svg"
+      },
+      {
+        "name": "warning_yellow",
+        "label": "Warning Yellow",
+        "accent": "#ffd24a",
+        "bg": "assets/halftone_yellow.svg"
+      },
+      {
+        "name": "violet_fog",
+        "label": "Violet Fog",
+        "accent": "#b48cff",
+        "bg": "assets/halftone_violet.svg"
+      },
+      {
+        "name": "graveyard",
+        "label": "Graveyard",
+        "accent": "#cbd5e1",
+        "bg": "assets/halftone_gray.svg"
+      },
+      {
+        "name": "splatter",
+        "label": "Ink Splatter",
+        "accent": "#e9eefc",
+        "bg": "assets/ink_splatter.svg"
+      },
+      {
+        "name": "pulse",
+        "label": "Pulse",
+        "accent": "#ff9f4a",
+        "bg": "assets/halftone_orange.svg"
+      }
+    ],
+    "bonus_room_id": 19,
+    "max_attempts_per_question": 3,
+    "penalty_per_question": 0.02,
+    "bonus_per_minigame": 0.02,
+    "max_minigame_bonus": 0.06,
+    "max_hints_total": 5
+  },
+  "questions": [
+    {
+      "id": "R1-Q1",
+      "room": 1,
+      "type": "mcq",
+      "prompt": "Which best describes a prokaryotic cell?",
+      "choices": [
+        "Has a nucleus and many membrane-bound organelles",
+        "Simple cell with no nucleus and no membrane-bound organelles",
+        "Only found in plants",
+        "Always multicellular"
+      ],
+      "answer": "Simple cell with no nucleus and no membrane-bound organelles",
+      "explain": "Prokaryotes lack a nucleus and membrane-bound organelles.",
+      "hint": "Use your notes’ definition: this cell type is described as simpler/smaller, and its DNA isn’t inside a nucleus.",
+      "hints": [
+        "Use your notes’ definition: this cell type is described as simpler/smaller, and its DNA isn’t inside a nucleus.",
+        "Pick the choice that explicitly says **no nucleus** (and no membrane‑bound organelles)."
+      ]
+    },
+    {
+      "id": "R1-Q2",
+      "room": 2,
+      "type": "mcq",
+      "prompt": "Which best describes a eukaryotic cell?",
+      "choices": [
+        "Complex cell with a nucleus and membrane-bound organelles",
+        "No DNA",
+        "Only bacteria",
+        "Always smaller than prokaryotes"
+      ],
+      "answer": "Complex cell with a nucleus and membrane-bound organelles",
+      "explain": "Eukaryotes have a nucleus and membrane-bound organelles.",
+      "hint": "Use the notes’ definition: this cell type is more complex/larger and includes internal parts (organelles) with specific jobs.",
+      "hints": [
+        "Use the notes’ definition: this cell type is more complex/larger and includes internal parts (organelles) with specific jobs.",
+        "Pick the choice that explicitly says **has a nucleus** and **membrane‑bound organelles**."
+      ]
+    },
+    {
+      "id": "R1-Q3",
+      "room": 3,
+      "type": "mcq",
+      "prompt": "Where is DNA located in a prokaryotic cell?",
+      "choices": [
+        "Inside a nucleus",
+        "In chloroplasts",
+        "Floating freely in the cell (cytoplasm)",
+        "Inside mitochondria"
+      ],
+      "answer": "Floating freely in the cell (cytoplasm)",
+      "explain": "Prokaryotes do not have a nucleus, so DNA is not enclosed.",
+      "hint": "Your notes call this the cell’s **control center**—it holds the genetic material in complex cells.",
+      "hints": [
+        "Your notes call this the cell’s **control center**—it holds the genetic material in complex cells.",
+        "Pick the option that directly says it **stores DNA** / is the **control center**."
+      ]
+    },
+    {
+      "id": "R1-Q4",
+      "room": 4,
+      "type": "mcq",
+      "prompt": "Which organisms are prokaryotes?",
+      "choices": [
+        "Animals and plants",
+        "Bacteria and archaea",
+        "Fungi and protists",
+        "Only protists"
+      ],
+      "answer": "Bacteria and archaea",
+      "explain": "Bacteria and archaea are the two main prokaryote groups.",
+      "hint": "In your notes, these are the ‘small parts’ inside a cell that do different jobs (think of the examples listed).",
+      "hints": [
+        "In your notes, these are the ‘small parts’ inside a cell that do different jobs (think of the examples listed).",
+        "Pick the definition that says **small structures that perform specific functions** in the cell."
+      ]
+    },
+    {
+      "id": "R1-Q5",
+      "room": 5,
+      "type": "mcq",
+      "prompt": "What is the main job of the cell membrane?",
+      "explain": "The cell membrane regulates movement in/out of the cell.",
+      "hint": "Your notes say this part **controls what enters and leaves**—a protective boundary like ‘skin/orange peel.’",
+      "hints": [
+        "Your notes say this part **controls what enters and leaves**—a protective boundary like ‘skin/orange peel.’",
+        "Pick the choice that directly says it **regulates what enters/leaves** the cell (the gatekeeper boundary)."
+      ],
+      "choices": [
+        "Make DNA",
+        "Control what enters and leaves the cell",
+        "Give the cell a nucleus",
+        "Make chlorophyll"
+      ],
+      "answer": "Control what enters and leaves the cell"
+    },
+    {
+      "id": "R2-Q1",
+      "room": 6,
+      "type": "mcq",
+      "prompt": "Typical size range of prokaryotes is about…",
+      "choices": [
+        "0.1–0.5 micrometers",
+        "10–100 micrometers",
+        "1–10 centimeters",
+        "0.1–0.5 meters"
+      ],
+      "answer": "0.1–0.5 micrometers",
+      "explain": "Prokaryotes are very small (around 0.1–0.5 µm).",
+      "hint": "Check the notes: the ‘simple’ cell type does **not** have the structure that houses DNA.",
+      "hints": [
+        "Check the notes: the ‘simple’ cell type does **not** have the structure that houses DNA.",
+        "Answer from the exact sentence: **prokaryotes do not have a nucleus**."
+      ]
+    },
+    {
+      "id": "R2-Q2",
+      "room": 7,
+      "type": "mcq",
+      "prompt": "Typical size range of eukaryotes is about…",
+      "choices": [
+        "0.1–0.5 micrometers",
+        "10–100 micrometers",
+        "0.01–0.05 micrometers",
+        "1000–5000 micrometers"
+      ],
+      "answer": "10–100 micrometers",
+      "explain": "Eukaryotic cells are larger (about 10–100 µm).",
+      "hint": "Use the size ranges in the notes: one type is usually larger (10–100 µm) and more complex than the other (0.1–0.5 µm).",
+      "hints": [
+        "Use the size ranges in the notes: one type is usually larger (10–100 µm) and more complex than the other (0.1–0.5 µm).",
+        "Choose True if it matches: **eukaryotes are generally bigger/more complex**."
+      ]
+    },
+    {
+      "id": "R2-Q3",
+      "room": 8,
+      "type": "match",
+      "prompt": "Match each group to its cell type.",
+      "pairs": [
+        [
+          "Animals",
+          "Eukaryote"
+        ],
+        [
+          "Plants",
+          "Eukaryote"
+        ],
+        [
+          "Fungi",
+          "Eukaryote"
+        ],
+        [
+          "Protists",
+          "Eukaryote"
+        ],
+        [
+          "Bacteria",
+          "Prokaryote"
+        ],
+        [
+          "Archaea",
+          "Prokaryote"
+        ]
+      ],
+      "hint": "Match by keywords: ‘control center’ → nucleus; ‘controls what enters/leaves’ → membrane; ‘simple/no nucleus’ → prokaryote; ‘complex/organelles’ → eukaryote.",
+      "explain": "Animals/plants/fungi/protists are eukaryotic; bacteria and archaea are prokaryotic.",
+      "hints": [
+        "Match by keywords: ‘control center’ → nucleus; ‘controls what enters/leaves’ → membrane; ‘simple/no nucleus’ → prokaryote; ‘complex/organelles’ → eukaryote.",
+        "Finish with the exact phrases: nucleus = **control center (DNA)**; membrane = **controls enters/leaves**; prokaryote = **simple/no nucleus**; eukaryote = **complex/has nucleus + organelles**."
+      ]
+    },
+    {
+      "id": "R2-Q4",
+      "room": 9,
+      "type": "mcq",
+      "prompt": "Archaea are…",
+      "choices": [
+        "Eukaryotes with chloroplasts",
+        "Prokaryotes similar to bacteria; some live in extreme environments",
+        "Only found in human blood",
+        "Always multicellular"
+      ],
+      "answer": "Prokaryotes similar to bacteria; some live in extreme environments",
+      "explain": "Archaea are prokaryotes and can be extremophiles (hot, salty, etc.).",
+      "hint": "Think: extreme environments.",
+      "hints": [
+        "Think: extreme environments.",
+        "Use the definition wording from your notes to choose the exact match."
+      ]
+    },
+    {
+      "id": "R2-Q5",
+      "room": 10,
+      "type": "short",
+      "prompt": "Convert 1 micrometer into meters (write it using powers of ten).",
+      "answer_regex": "1\\s*(x|×)\\s*10\\s*\\-?6|10\\^\\-6|1e\\-6",
+      "answer_example": "1 × 10⁻⁶ meters",
+      "explain": "1 µm equals 1 × 10⁻⁶ meters (0.000001 m).",
+      "hint": "Micro = one-millionth.",
+      "hints": [
+        "Micro = one-millionth.",
+        "Use the definition wording from your notes to choose the exact match."
+      ]
+    },
+    {
+      "id": "R3-Q1",
+      "room": 11,
+      "type": "mcq",
+      "prompt": "Both prokaryotic and eukaryotic cells have…",
+      "choices": [
+        "A nucleus",
+        "Ribosomes and a cell membrane",
+        "Chloroplasts",
+        "Only a cell wall"
+      ],
+      "answer": "Ribosomes and a cell membrane",
+      "explain": "Both have cell membrane, cytoplasm, and ribosomes.",
+      "hint": "Think of the parts ALL cells share.",
+      "hints": [
+        "Think of the parts ALL cells share.",
+        "Use the definition wording from your notes to choose the exact match."
+      ]
+    },
+    {
+      "id": "R3-Q2",
+      "room": 12,
+      "type": "mcq",
+      "prompt": "Which organelle produces energy (ATP) for the cell?",
+      "choices": [
+        "Nucleus",
+        "Cell membrane",
+        "Mitochondria",
+        "Cytoplasm"
+      ],
+      "answer": "Mitochondria",
+      "explain": "Mitochondria are known as the 'powerhouse of the cell' because they produce ATP (energy).",
+      "hint": "Think about the organelle that makes energy.",
+      "hints": [
+        "Think: Which organelle is nicknamed the 'powerhouse of the cell'?",
+        "Choose the structure that produces ATP (cell energy)."
+      ]
+    },
+    {
+      "id": "R3-Q3",
+      "room": 13,
+      "type": "mcq",
+      "prompt": "Which structure gives many prokaryotic cells extra support?",
+      "choices": [
+        "Cell wall",
+        "Mitochondria",
+        "Nucleolus",
+        "Chloroplast"
+      ],
+      "answer": "Cell wall",
+      "explain": "Many prokaryotes have a cell wall for shape/support.",
+      "hint": "Extra layer outside the membrane.",
+      "hints": [
+        "Extra layer outside the membrane.",
+        "Use the definition wording from your notes to choose the exact match."
+      ]
+    },
+    {
+      "id": "R3-Q4",
+      "room": 14,
+      "type": "mcq",
+      "prompt": "What do mitochondria do?",
+      "choices": [
+        "Make proteins",
+        "Make energy for the cell",
+        "Store DNA in plants",
+        "Help bacteria swim"
+      ],
+      "answer": "Make energy for the cell",
+      "explain": "Mitochondria are involved in energy production.",
+      "hint": "Think: 'powerhouse'.",
+      "hints": [
+        "Think: 'powerhouse'.",
+        "Use the definition wording from your notes to choose the exact match."
+      ]
+    },
+    {
+      "id": "R3-Q5",
+      "room": 15,
+      "type": "mcq",
+      "prompt": "Chloroplasts are found in…",
+      "choices": [
+        "Animal cells",
+        "Plant cells",
+        "All bacteria",
+        "All cells"
+      ],
+      "answer": "Plant cells",
+      "explain": "Chloroplasts help plants make food via photosynthesis.",
+      "hint": "Photosynthesis = plants.",
+      "hints": [
+        "Photosynthesis = plants.",
+        "Use the definition wording from your notes to choose the exact match."
+      ]
+    },
+    {
+      "id": "R3-Q6",
+      "room": 16,
+      "type": "short",
+      "prompt": "Name TWO things prokaryotic and eukaryotic cells have in common.",
+      "answer_regex": "(cell\\s*membrane|membrane).*(cytoplasm|cytoplasma|cytosol|ribosome|ribosomes)|(cytoplasm|cytoplasma|cytosol).*(cell\\s*membrane|membrane|ribosome|ribosomes)|(ribosome|ribosomes).*(cell\\s*membrane|membrane|cytoplasm|cytoplasma|cytosol)",
+      "answer_example": "They both have a cell membrane and ribosomes (and cytoplasm).",
+      "explain": "Both types share a cell membrane, cytoplasm, and ribosomes.",
+      "hint": "Use 2 of these: cell membrane, cytoplasm, ribosomes.",
+      "hints": [
+        "Use 2 of these: cell membrane, cytoplasm, ribosomes.",
+        "Use the definition wording from your notes to choose the exact match."
+      ]
+    },
+    {
+      "id": "R3-Q7",
+      "room": 17,
+      "type": "short",
+      "prompt": "Why are organelles important in eukaryotic cells?",
+      "answer_regex": "(different|specific).*(job|function|tasks)|help.*(cell).*(work|survive)|organelles.*(do|perform).*(jobs|functions)",
+      "answer_example": "Organelles do specific jobs that help the cell work efficiently.",
+      "explain": "Organelles are specialized structures that carry out specific functions for the cell.",
+      "hint": "Say: they do different jobs.",
+      "hints": [
+        "Say: they do different jobs.",
+        "Use the definition wording from your notes to choose the exact match."
+      ]
+    },
+    {
+      "id": "R3-Q8",
+      "room": 18,
+      "type": "short",
+      "prompt": "Give ONE example of an organism with prokaryotic cells.",
+      "answer_regex": "(bacteria|archaea|bacterium)",
+      "answer_example": "Bacteria (or archaea).",
+      "explain": "Bacteria and archaea are prokaryotes.",
+      "hint": "Two options: bacteria or archaea.",
+      "hints": [
+        "Two options: bacteria or archaea.",
+        "Use the definition wording from your notes to choose the exact match."
+      ]
+    },
+    {
+      "id": "BONUS-1",
+      "room": 19,
+      "type": "mcq",
+      "prompt": "FINAL BOSS: The Cure Vault is locked. Which structure is found in plant cells but NOT animal cells?",
+      "choices": [
+        "Mitochondria",
+        "Ribosomes",
+        "Chloroplast",
+        "Cell membrane"
+      ],
+      "answer": "Chloroplast",
+      "explain": "Chloroplasts are found in plant cells and do photosynthesis.",
+      "hint": "Think plant-only structures: the one tied to capturing light energy/food-making is the key.",
+      "hints": [
+        "Think plant-only structures: the one tied to capturing light energy/food-making is the key.",
+        "Pick the organelle explicitly linked to **photosynthesis** (plant cells, not animal cells)."
+      ]
+    }
+  ]
+}

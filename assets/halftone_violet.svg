@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <rect width="120" height="120" fill="transparent"/>
+  <g fill="#b48cff" fill-opacity="0.14">
+    <circle cx="15" cy="15" r="5"/><circle cx="40" cy="15" r="5"/><circle cx="65" cy="15" r="5"/><circle cx="90" cy="15" r="5"/><circle cx="115" cy="15" r="5"/><circle cx="15" cy="40" r="5"/><circle cx="40" cy="40" r="5"/><circle cx="65" cy="40" r="5"/><circle cx="90" cy="40" r="5"/><circle cx="115" cy="40" r="5"/><circle cx="15" cy="65" r="5"/><circle cx="40" cy="65" r="5"/><circle cx="65" cy="65" r="5"/><circle cx="90" cy="65" r="5"/><circle cx="115" cy="65" r="5"/><circle cx="15" cy="90" r="5"/><circle cx="40" cy="90" r="5"/><circle cx="65" cy="90" r="5"/><circle cx="90" cy="90" r="5"/><circle cx="115" cy="90" r="5"/><circle cx="15" cy="115" r="5"/><circle cx="40" cy="115" r="5"/><circle cx="65" cy="115" r="5"/><circle cx="90" cy="115" r="5"/><circle cx="115" cy="115" r="5"/>
+  </g>
+</svg>

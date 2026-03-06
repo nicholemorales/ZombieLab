@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="transparent"/>
+  <g fill="rgba(255,255,255,.10)">
+    <path d="M300 60l36 88 78-52-34 90 96 10-78 52 78 52-96 10 34 90-78-52-36 88-36-88-78 52 34-90-96-10 78-52-78-52 96-10-34-90 78 52z"/>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="80" viewBox="0 0 600 80">
+  <rect width="600" height="80" fill="transparent"/>
+  <g opacity="0.18">
+    <path d="M-40 80L40 0h80L40 80z" fill="#ffd24a"/>
+    <path d="M40 80L120 0h80L120 80z" fill="#ffd24a"/>
+    <path d="M120 80L200 0h80L200 80z" fill="#ffd24a"/>
+    <path d="M200 80L280 0h80L280 80z" fill="#ffd24a"/>
+    <path d="M280 80L360 0h80L360 80z" fill="#ffd24a"/>
+    <path d="M360 80L440 0h80L440 80z" fill="#ffd24a"/>
+    <path d="M440 80L520 0h80L520 80z" fill="#ffd24a"/>
+    <path d="M520 80L600 0h80L600 80z" fill="#ffd24a"/>
+  </g>
+</svg>
